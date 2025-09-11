@@ -10,8 +10,8 @@ const env = {
   jwtSecret: process.env.JWT_SECRET ,
   logLevel: process.env.LOG_LEVEL || 'info',
   billingTickMs: parseInt(process.env.BILLING_TICK_MS || '60000', 10),
-  groqApiUrl: process.env.GROQ_API_URL,
-  groqApiKey: process.env.GROQ_API_KEY,
+  groqApiUrl: process.env.GROK_API_URL,
+  groqApiKey: process.env.GROK_API_KEY,
   groqModel: process.env.GROQ_MODEL,
 };
 
